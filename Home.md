@@ -4,7 +4,7 @@ Welcome to the split-buys wiki!
 
 [Split-buys live](https://www.google.com)
 
-- MVP List
+- [MVP List](mvp list)
 - Schema
 - Sample State
 - Frontend routes and components
