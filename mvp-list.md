@@ -1,6 +1,6 @@
 # MVP List
 
-Bluebird, a Twitter clone, is a social media application that allows users to publicly share short snippets of text that can be viewed and liked by other users.
+Splitbuys is a Splitwise clone application which lets users create and settle expenses linked to other users.    
 
 ### 1. Hosting on Heroku (04/03/2018)
 ### 2. New account creation, login, and guest/demo login (04/04/2018, 2 days)
