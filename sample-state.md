@@ -31,8 +31,8 @@
     comments: {
         1: {
            id: 1, 
-           authorId: 2,
-           expenseId: 1, 
+           author_id: 2,
+           expense_id: 1, 
            body: "Due date is next month but feel free to pay me now!"
         }
     }
