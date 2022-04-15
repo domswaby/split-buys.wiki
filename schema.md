@@ -21,15 +21,14 @@
 
 ## `expenses`
 
-| column name | data type | details                                |
-|-------------|-----------|----------------------------------------|
-| id          | integer   | not null, primary key                  |
-| debtor_id   | integer   | not null, foreign key, indexed, unique |
-| title       | string    | not null                               |
-| amount      | integer   | not null                               |
+| column name  | data type | details               |
+|--------------|-----------|-----------------------|
+| id           | integer   | not null, primary key |
+| title        | string    | not null              |
+| amount       | integer   | not null              |
+| dateIncurred | date      | not null              |
+| dueDate      | date      |                       |
 
-- index on `user_id`, `unique: true`
-- `debtor_id` references `users`
 - `has_many debtors`
 - `has_many comments`
 
