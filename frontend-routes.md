@@ -6,16 +6,17 @@
   - `SessionForm`
 - `/signup`
   - `SessionForm`
-- `/feed`
-  - `ChirpIndex`
-    - `ChirpIndexItem`
+- `/dashboard`
+  - `Dashboard`
+  - `ExpensesIndex`
+- `/activity`
+  - `Activity`    
 - `/users/:userId`
-  - `ProfileComponent`
-  - `ChirpIndex`
-    - `ChirpIndexItem`
-- `/chirps/new`
-  - `ChirpForm`
-- `/chirps/:chirpId`
-  - `ChirpShow`
-- `/chirps/:chirpId/edit`
-  - `ChirpForm`
+  - `Dashboard`
+  - `Expenses`
+- `/all`
+  - `Expenses`
+- `/friends/:friendId`
+  - `FriendShow`
+- `/account/settings`
+  - `Settings`
