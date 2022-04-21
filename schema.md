@@ -25,7 +25,7 @@
 |--------------|-----------|-----------------------|
 | id           | integer   | not null, primary key |
 | title        | string    | not null              |
-| amount       | integer   | not null              |
+| amount       | float     | not null              |
 | dateIncurred | date      | not null              |
 | dueDate      | date      |                       |
 
