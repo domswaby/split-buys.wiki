@@ -26,8 +26,8 @@
 | `id`           | integer   | not null, primary key |
 | `title`        | string    | not null              |
 | `amount`       | float     | not null              |
-| `dateIncurred` | datetime  | not null              |
-| `dueDate`      | datetime  |                       |
+| `date_incurred`| datetime  | not null              |
+| `due_date`     | datetime  |                       |
 
 - `has_many debtors`
 - `has_many comments`
