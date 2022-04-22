@@ -14,7 +14,7 @@ Splitbuys is a Splitwise clone application which lets users create and settle ex
   - Logged in users can settle expenses with friends
   - Users can delete friends
 ### 4. Bills / Expenses (04/29/2022, 2 days)
-  - Logged in users can add, edit, and delete expenses
+  - Logged in users can create, edit / update, and delete expenses
   - Logged in users can use expense tools to record the nature of the expense
   - Logged in users can add and delete comments for expenses
 ### 5. Transaction History (04/30/2022, 1 day)
