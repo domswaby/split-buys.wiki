@@ -15,22 +15,37 @@
 - index on `username`, `unique: true`
 - index on `email`, `unique: true`
 - index on `session_token`, `unique: true`
-- `has_many friends` 
-- `has_many expenses`
+- `has_many friends through friendships` 
+- `has_many expenses through user_expenses`
 - `has_many comments`
 
 ## `expenses`
 
-| column name    | data type | details               |
-|----------------|-----------|-----------------------|
-| `id`           | integer   | not null, primary key |
-| `title`        | string    | not null              |
-| `amount`       | float     | not null              |
-| `date_incurred`| datetime  | not null              |
-| `due_date`     | datetime  |                       |
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| `id`          | integer   | not null, primary key |
+| `title`       | string    | not null              |
+| `amount`      | float     | not null              |
+| `description` | text      | not null              |
+| `create_at`   | datetime  | not null              |
+| `updated_at`  | datetime  | not null              |
 
-- `has_many debtors`
+- `has_many debtors through user_expenses source user`
 - `has_many comments`
+
+## `user_expenses`
+
+| column name  | data type | details               |
+|--------------|-----------|-----------------------|
+| `id`         | integer   | not null, primary key |
+| `user_id`    | integer   | not null, foreign key |
+| `expense_id` | integer   | not null, foreign key |
+| `balance`    | float     | not null              |
+| `created_at` | datetime  | not null              |
+| `updated_at` | datetime  | not null              |
+
+- `expense_id` foreign key references expenses table
+- `user_id` foreign key references users table
 
 ## `comments`
 
@@ -45,7 +60,24 @@
 - `expense_id` references `expenses`
 - `belongs_to user`
 - `belongs_to expense` 
-- index on `[:chirp_id, :user_id], unique: true`
+
+## `friendships`
+
+| column name  | data type | details               |
+|--------------|-----------|-----------------------|
+| `id`         | integer   | not null, primary key |
+| `user_id`    | integer   | not null, foreign key |
+| `friend_id`  | integer   | not null, foreign key |
+| `created_at` | datetime  | not null              |
+| `updated_at` | datetime  | not null              |
+
+- `author_id` references `users`
+- `expense_id` references `expenses`
+- `belongs_to user`
+- `belongs_to friend`
+- `index for uniqueness on [:user_id, :friend_id]` to prevent friending more than once
+
+
 
 
 
