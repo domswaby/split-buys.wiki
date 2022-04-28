@@ -72,7 +72,7 @@
 | `updated_at` | datetime  | not null              |
 
 - `author_id` references `users`
-- `expense_id` references `expenses`
+- `friend_id` references `users`
 - `belongs_to user`
 - `belongs_to friend`
 - `index for uniqueness on [:user_id, :friend_id]` to prevent friending more than once
