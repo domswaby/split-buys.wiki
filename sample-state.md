@@ -55,7 +55,7 @@
   errors: {
     session: ["Incorrect username/password"],
     comments: ["Comment body cannot be blank"],
-    friends: ["Can't find that user"]
+    friendships: ["Can't find that user"]
   },
   session: { id: 70 }
 }```
