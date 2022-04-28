@@ -21,7 +21,7 @@
 - `POST /api/expenses` - create a new expense for a user
 - `PATCH /api/expenses/:id` - update an expense for a user
 - `DELETE /api/expenses/:id` - delete an expense for a user
-# `user_expenses`
+### `user_expenses`
 - `POST /api/user_expenses` - add a user to an expense
 - `DELETE /api/user_expenses:id` - delete a user from an expense
 ### `comments`
