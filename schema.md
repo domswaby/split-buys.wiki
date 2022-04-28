@@ -32,7 +32,7 @@
 | `created_at`   | datetime  | not null              |
 | `updated_at`   | datetime  | not null              |
 
-- `has_many debtors through user_expenses source user`
+- `has_many expenders through user_expenses source user`
 - `has_many comments`
 
 ## `user_expenses`
