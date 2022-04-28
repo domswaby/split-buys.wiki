@@ -5,15 +5,11 @@
 - `/login`
   - `SessionForm`
 - `/signup`
-  - `SessionForm`
+  - `SignupForm`
 - `/dashboard`
   - `Dashboard`
-  - `ExpensesIndex`
 - `/activity`
   - `Activity`    
-- `/users/:userId`
-  - `Dashboard`
-  - `Expenses`
 - `/all`
   - `Expenses`
 - `/friends/:friendId`
