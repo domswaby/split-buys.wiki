@@ -27,14 +27,14 @@
       11: {
         id: 11,
         username: "bread_sharer",   
-        email: bread@gmail.com,
+        email: "bread@gmail.com",
         friends: [5,9,4,3],
         expenses: [8,3,4,19]    
       },
       25: {
         id: 25,
         username: "best_roomie",
-        email: best_roomie@gmail.com,
+        email: "best_roomie@gmail.com",
         friends: [5,18,10,3],
         expenses: [10,19,6,7]
       }
