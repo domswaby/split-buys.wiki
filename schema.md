@@ -21,14 +21,16 @@
 
 ## `expenses`
 
-| column name   | data type | details               |
-|---------------|-----------|-----------------------|
-| `id`          | integer   | not null, primary key |
-| `title`       | string    | not null              |
-| `amount`      | float     | not null              |
-| `description` | text      | not null              |
-| `create_at`   | datetime  | not null              |
-| `updated_at`  | datetime  | not null              |
+| column name    | data type | details               |
+|----------------|-----------|-----------------------|
+| `id`           | integer   | not null, primary key |
+| `title`        | string    | not null              |
+| `amount`       | float     | not null              |
+| `split_type`   | string    | not null              |
+| `payer_id`     | integer   | not null              |
+| `dateIncurred` | datetime  | not null              |
+| `created_at`   | datetime  | not null              |
+| `updated_at`   | datetime  | not null              |
 
 - `has_many debtors through user_expenses source user`
 - `has_many comments`
